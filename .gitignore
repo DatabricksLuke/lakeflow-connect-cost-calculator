@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+build/
+.env
+.databricks/
+.smoke-test/
+test-results/
+playwright-report/
